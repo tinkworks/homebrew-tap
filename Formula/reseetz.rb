@@ -1,8 +1,12 @@
-class RustBuild < Formula
-  desc "HTTP/1.1+2 server, client, and load generator (reseetz)"
+class Reseetz < Formula
+  desc "Proxy to a model provider that keeps verifiable receipts of what it said"
   homepage "https://github.com/tinkworks/reseetz"
-  version "0.1.0"
   license "FSL-1.1-ALv2"
+
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
 
   on_macos do
     on_arm do
@@ -24,11 +28,6 @@ class RustBuild < Formula
       url "https://github.com/tinkworks/reseetz/releases/download/v0.1.0/reseetz-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "9a94cf224321209bd459229847384cc410a6587a8c48c6bd980ddf57503ffe01"
     end
-  end
-
-  livecheck do
-    url :stable
-    strategy :github_latest
   end
 
   def install
