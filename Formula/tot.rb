@@ -1,5 +1,5 @@
 class Tot < Formula
-  desc "Small, fast decision models that classify, score and detect"
+  desc "Eval and regression gate for small decision models"
   homepage "https://github.com/tinkworks/tot"
   license "FSL-1.1-ALv2"
 
