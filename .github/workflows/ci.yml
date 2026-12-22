@@ -1,7 +1,8 @@
 name: CI
 
-# Style, audit, checksums, install and test of every formula. Release jobs push formulas straight to main,
-# so main is checked too, and once a week everything is: a formula can break without a change here.
+# A pull request installs and tests the formulas it changes; all of them when it changes the checks. Release jobs
+# push formulas straight to main, so main is checked too, and once a week everything is: a formula can break
+# without a change here. Strangers' pull requests run here: no secret, and rights to read only.
 on:
   push:
     branches: [main]
@@ -30,20 +31,29 @@ jobs:
       HOMEBREW_NO_AUTO_UPDATE: 1
       HOMEBREW_NO_ENV_HINTS: 1
       HOMEBREW_NO_INSTALL_CLEANUP: 1
+      # In a pull request HEAD is the merge, and its first parent is main. Empty: every formula.
+      SINCE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2
+      - run: scripts/check.sh names
+      - run: scripts/check-test.sh
+      # Once is enough here too, and Ubuntu's image has shellcheck.
+      - if: runner.os == 'Linux'
+        run: shellcheck scripts/*.sh
       # Ubuntu's image has Homebrew, but not on the PATH.
       - if: runner.os == 'Linux'
         run: echo /home/linuxbrew/.linuxbrew/bin >>"$GITHUB_PATH"
       - run: brew update
-      - run: scripts/check.sh link
-      # The same answer on every system, so once.
+      - run: scripts/check.sh tap
+      # These two answer the same on every system, so once.
       - if: runner.os == 'macOS'
         run: scripts/check.sh lint
-      - if: ${{ !cancelled() }}
-        run: scripts/check.sh install
+      - if: runner.os == 'macOS'
+        run: scripts/check.sh fetch "$SINCE"
+      - run: scripts/check.sh install "$SINCE"
 
   # The one check to require: its name stays when the matrix changes.
   ci:
