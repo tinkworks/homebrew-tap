@@ -22,6 +22,7 @@ and installing it by its full name trusts that one formula ([Tap Trust](https://
 | [`release-plan`](https://github.com/tinkworks/release-plan) | Decide what a push, tag or pull request would release | no |
 | [`repo-rules`](https://github.com/tinkworks/repo-rules) | Check a repository's written rules without compiling anything | no |
 | [`reseetz`](https://github.com/tinkworks/reseetz) | Proxy to a model provider that keeps verifiable receipts of what it said | yes |
+| [`tlala`](https://github.com/tinkworks/tlala) | Model checker for TLA+ specifications that needs no Java | no |
 | [`tot`](https://github.com/tinkworks/tot) | Eval and regression gate for small decision models | yes |
 
 Every formula has a build for Macs with Apple silicon and for Linux on x86-64 and arm64. They install the binaries of
