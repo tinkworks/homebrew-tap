@@ -1,8 +1,8 @@
 class CiVerdict < Formula
   desc "Decide which CI checks a change needs and whether they all passed"
   homepage "https://github.com/tinkworks/ci-verdict"
-  url "https://github.com/tinkworks/ci-verdict/releases/download/v0.4.3/ci-verdict-aarch64-apple-darwin-v0.4.3.tar.gz"
-  sha256 "b55d22de124a5a5fb0118a02c7e9255d0f6f155c2d20f15e88f31e1224e4a63f"
+  url "https://github.com/tinkworks/ci-verdict/releases/download/v0.5.1/ci-verdict-aarch64-apple-darwin-v0.5.1.tar.gz"
+  sha256 "2ee2bd914215b663833d3f67601c829f80e381c1f00091ca4eed0e7fab8eb779"
   license "FSL-1.1-ALv2"
 
   livecheck do
@@ -16,12 +16,12 @@ class CiVerdict < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/tinkworks/ci-verdict/releases/download/v0.4.3/ci-verdict-aarch64-unknown-linux-musl-v0.4.3.tar.gz"
-      sha256 "0dea2f773093b30637de8ac41899227105ac4039e532fef868df13e7dbc65799"
+      url "https://github.com/tinkworks/ci-verdict/releases/download/v0.5.1/ci-verdict-aarch64-unknown-linux-musl-v0.5.1.tar.gz"
+      sha256 "78571884a791ff6eb4d9e9e59864c425417f91e6da83fc26f445a5497174ac26"
     end
     on_intel do
-      url "https://github.com/tinkworks/ci-verdict/releases/download/v0.4.3/ci-verdict-x86_64-unknown-linux-musl-v0.4.3.tar.gz"
-      sha256 "015bd6df4d63a185173693a54735a956e0881c05ee582c73b54a185570d916ff"
+      url "https://github.com/tinkworks/ci-verdict/releases/download/v0.5.1/ci-verdict-x86_64-unknown-linux-musl-v0.5.1.tar.gz"
+      sha256 "6cfd1e907bc62a1906ad13a6071713e6cbbd0564a484d2cc3f8a1719dfdf9dad"
     end
   end
 

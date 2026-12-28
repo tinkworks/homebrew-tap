@@ -1,8 +1,8 @@
 class CiSetup < Formula
   desc "Fetch code, Rust toolchain and dependency cache for a CI job at once"
   homepage "https://github.com/tinkworks/ci-setup"
-  url "https://github.com/tinkworks/ci-setup/releases/download/v0.3.11/ci-setup-aarch64-apple-darwin-v0.3.11.tar.gz"
-  sha256 "c868e67a900f67533b7b07c3ee3386d93e55da82c1596675b9b98e0a6805ade6"
+  url "https://github.com/tinkworks/ci-setup/releases/download/v0.5.0/ci-setup-aarch64-apple-darwin-v0.5.0.tar.gz"
+  sha256 "4e219237430f78dce77b6125ce32d82330ac50b1193e19b58636b5f608951e3c"
   license "FSL-1.1-ALv2"
 
   livecheck do
@@ -16,12 +16,12 @@ class CiSetup < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/tinkworks/ci-setup/releases/download/v0.3.11/ci-setup-aarch64-unknown-linux-musl-v0.3.11.tar.gz"
-      sha256 "5674f61c22ba115a12457825981667b3213e8debd4e7b92c6d0d0097436c7dbe"
+      url "https://github.com/tinkworks/ci-setup/releases/download/v0.5.0/ci-setup-aarch64-unknown-linux-musl-v0.5.0.tar.gz"
+      sha256 "181802f870cff77aab3b186143c73c7d581ee063b5072ce18c53ff41fa505fcd"
     end
     on_intel do
-      url "https://github.com/tinkworks/ci-setup/releases/download/v0.3.11/ci-setup-x86_64-unknown-linux-musl-v0.3.11.tar.gz"
-      sha256 "305d8432f639a551f5b226a769f21ff65ab23d7f400721bba944530a6871c94f"
+      url "https://github.com/tinkworks/ci-setup/releases/download/v0.5.0/ci-setup-x86_64-unknown-linux-musl-v0.5.0.tar.gz"
+      sha256 "3ded11d6e9b1a211862a0fdcfb0d27a44c9115b8b10408236cdea15aa6647c72"
     end
   end
 
