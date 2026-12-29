@@ -1,8 +1,8 @@
 class Tlala < Formula
   desc "Model checker for TLA+ specifications that needs no Java"
   homepage "https://github.com/tinkworks/tlala"
-  url "https://github.com/tinkworks/tlala/releases/download/v0.1.6/tlala-aarch64-apple-darwin-v0.1.6.tar.gz"
-  sha256 "272bd6d7d788bf46540d16c84c2c103320b66e5ac18d9b80299aa5af3c067e69"
+  url "https://github.com/tinkworks/tlala/releases/download/v0.1.7/tlala-aarch64-apple-darwin-v0.1.7.tar.gz"
+  sha256 "c5d2e2b509133bc2e1c9d8cba92dde25836727260bb2d67351c93ac744e06497"
   license "FSL-1.1-ALv2"
 
   livecheck do
@@ -16,12 +16,12 @@ class Tlala < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/tinkworks/tlala/releases/download/v0.1.6/tlala-aarch64-unknown-linux-musl-v0.1.6.tar.gz"
-      sha256 "b3d6ae2510e30fb1db219c36bf7a78c1cf33253d812703d89b9a9e845fdbcc1f"
+      url "https://github.com/tinkworks/tlala/releases/download/v0.1.7/tlala-aarch64-unknown-linux-musl-v0.1.7.tar.gz"
+      sha256 "caaadebbe0bfe94e720dcfca873862673394b1b32e97afcb7d489aff2b35e179"
     end
     on_intel do
-      url "https://github.com/tinkworks/tlala/releases/download/v0.1.6/tlala-x86_64-unknown-linux-musl-v0.1.6.tar.gz"
-      sha256 "4faf517e7c812643be23e3a01503b9a5c7358dd50706be64bc38509f9b583127"
+      url "https://github.com/tinkworks/tlala/releases/download/v0.1.7/tlala-x86_64-unknown-linux-musl-v0.1.7.tar.gz"
+      sha256 "d2947fc8391197030e66657dc12096b543a857760f8909dee770aac89974d981"
     end
   end
 
