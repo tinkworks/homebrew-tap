@@ -18,6 +18,7 @@ and installing it by its full name trusts that one formula ([Tap Trust](https://
 | [`lock-rules`](https://github.com/tinkworks/lock-rules) | Show what a change did to Cargo.lock and fail on what needs a person | no |
 | [`nagz`](https://github.com/tinkworks/nagz) | Standalone Rust linter for clippy's checks that need no compiling | no |
 | [`one-unit`](https://github.com/tinkworks/one-unit) | Run one test or lint one crate and say whether it passed | no |
+| [`pgmem`](https://github.com/tinkworks/pgmem) | In-memory Postgres-wire-compatible database for tests | yes |
 | [`pgmig`](https://github.com/tinkworks/pgmig) | Postgres schema migrations from plain SQL | yes |
 | [`release-plan`](https://github.com/tinkworks/release-plan) | Decide what a push, tag or pull request would release | no |
 | [`repo-rules`](https://github.com/tinkworks/repo-rules) | Check a repository's written rules without compiling anything | no |
