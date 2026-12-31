@@ -16,6 +16,7 @@ and installing it by its full name trusts that one formula ([Tap Trust](https://
 | [`ci-verdict`](https://github.com/tinkworks/ci-verdict) | Decide which CI checks a change needs and whether they all passed | no |
 | [`erk`](https://github.com/tinkworks/erk) | Find and remove secrets from text before it leaves your machine | yes |
 | [`lock-rules`](https://github.com/tinkworks/lock-rules) | Show what a change did to Cargo.lock and fail on what needs a person | no |
+| [`muztazh`](https://github.com/tinkworks/muztazh) | Set up cargo and Gradle for a muztazh package cache and manage its tokens | no |
 | [`nagz`](https://github.com/tinkworks/nagz) | Standalone Rust linter for clippy's checks that need no compiling | no |
 | [`one-unit`](https://github.com/tinkworks/one-unit) | Run one test or lint one crate and say whether it passed | no |
 | [`pgmem`](https://github.com/tinkworks/pgmem) | In-memory Postgres-wire-compatible database for tests | yes |
